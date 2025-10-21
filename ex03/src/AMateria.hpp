@@ -6,16 +6,16 @@
 /*   By: sliziard <sliziard@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/21 18:06:22 by sliziard          #+#    #+#             */
-/*   Updated: 2025/10/21 18:15:39 by sliziard         ###   ########.fr       */
+/*   Updated: 2025/10/21 22:15:27 by sliziard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef AMATERIA_HPP
-#define AMATERIA_HPP
+# define AMATERIA_HPP
 
-#include "ICharacter.hpp"
+# include "ICharacter.hpp"
 
-#define PRINT_CALLER
+# define PRINT_CALLER
 
 class AMateria
 {
@@ -33,8 +33,8 @@ public:
 
 	std::string const &getType() const;
 
-	virtual AMateria *clone() const = 0;
-	virtual void	  use(ICharacter &target) = 0;
+	virtual AMateria	*clone() const = 0;
+	virtual void		use(ICharacter &target) = 0;
 };
 
 #endif

@@ -6,17 +6,17 @@
 /*   By: sliziard <sliziard@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/04 16:00:28 by sliziard          #+#    #+#             */
-/*   Updated: 2025/10/21 19:04:52 by sliziard         ###   ########.fr       */
+/*   Updated: 2025/10/21 22:15:01 by sliziard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef CHARACTER_HPP
-#define CHARACTER_HPP
+# define CHARACTER_HPP
 
-#include "ASlot.hpp"
-#include "ICharacter.hpp"
+# include "ASlot.hpp"
+# include "ICharacter.hpp"
 
-#define PRINT_CALLER
+# define PRINT_CALLER
 
 struct s_lst
 {

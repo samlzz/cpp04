@@ -6,7 +6,7 @@
 /*   By: sliziard <sliziard@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/21 18:20:32 by sliziard          #+#    #+#             */
-/*   Updated: 2025/10/21 19:34:33 by sliziard         ###   ########.fr       */
+/*   Updated: 2025/10/21 21:20:24 by sliziard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -96,7 +96,7 @@ AMateria *ASlot::rm(int idx)
 
 AMateria *ASlot::get(int idx) const
 {
-	if (idx < 0 || idx > _n_slots)
+	if (idx < 0 || idx >= _n_slots)
 		return (NULL);
 	return (_slots[idx]);
 }

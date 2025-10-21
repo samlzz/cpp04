@@ -6,7 +6,7 @@
 /*   By: sliziard <sliziard@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/21 19:15:52 by sliziard          #+#    #+#             */
-/*   Updated: 2025/10/21 19:15:53 by sliziard         ###   ########.fr       */
+/*   Updated: 2025/10/21 22:12:11 by sliziard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -72,7 +72,9 @@ Character &Character::operator=(const Character &other)
 // * Methods
 struct s_lst	*Character::drop_new(void *content)
 {
-	return new (struct s_lst){content, NULL};
+	struct s_lst	*node = new s_lst();
+	node->data = content;
+	return node;
 }
 
 void	Character::drop_add_back(AMateria *material)
@@ -120,7 +122,7 @@ void Character::equip(AMateria *m)
 		std::cout << _name << " equipped materia " << m->getType()
 				  << " in slot " << i << std::endl;
 	else
-		std::cout << _name << " could not equip" << m->getType();
+		std::cout << _name << " could not equip " << m->getType() << std::endl;
 #endif
 }
 
@@ -141,7 +143,7 @@ void Character::unequip(int idx)
 
 void Character::use(int idx, ICharacter &target)
 {
-	if (!this->_inventory.get(idx))
-		return;
-	this->_inventory.get(idx)->use(target);
+	AMateria	*materia = _inventory.get(idx);
+	if (materia)
+		materia->use(target);
 }

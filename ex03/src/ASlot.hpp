@@ -6,17 +6,17 @@
 /*   By: sliziard <sliziard@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/21 18:20:29 by sliziard          #+#    #+#             */
-/*   Updated: 2025/10/21 19:33:59 by sliziard         ###   ########.fr       */
+/*   Updated: 2025/10/21 22:15:11 by sliziard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef ASLOT_HPP
-#define ASLOT_HPP
+# define ASLOT_HPP
 
-#include "AMateria.hpp"
-#include <stdint.h>
+# include "AMateria.hpp"
+# include <stdint.h>
 
-#define PRINT_CALLER
+# define PRINT_CALLER
 
 class ASlot
 {

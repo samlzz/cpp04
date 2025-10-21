@@ -6,16 +6,16 @@
 /*   By: sliziard <sliziard@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/21 18:06:36 by sliziard          #+#    #+#             */
-/*   Updated: 2025/10/21 18:06:36 by sliziard         ###   ########.fr       */
+/*   Updated: 2025/10/21 22:14:09 by sliziard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef ICHARACTER_HPP
-#define ICHARACTER_HPP
+# define ICHARACTER_HPP
 
-#include <string>
+# include <string>
 
-#define PRINT_CALLER
+# define PRINT_CALLER
 
 class AMateria;
 

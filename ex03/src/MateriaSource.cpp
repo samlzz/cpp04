@@ -6,7 +6,7 @@
 /*   By: sliziard <sliziard@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/21 19:31:37 by sliziard          #+#    #+#             */
-/*   Updated: 2025/10/21 19:36:21 by sliziard         ###   ########.fr       */
+/*   Updated: 2025/10/21 22:12:34 by sliziard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -55,7 +55,14 @@ MateriaSource &MateriaSource::operator=(const MateriaSource &other)
 
 void MateriaSource::learnMateria(AMateria *m)
 {
-	this->_memory.push(m);
+	if (!m) return;
+	if (_memory.push(m) == -1)
+	{
+#ifdef PRINT_CALLER
+		std::cout << "MateriaSource memory full, discarding \"" << m->getType() << "\"\n";
+#endif
+		delete m;
+	}
 }
 
 AMateria *MateriaSource::createMateria(std::string const &type)
@@ -68,7 +75,7 @@ AMateria *MateriaSource::createMateria(std::string const &type)
 	i = 0;
 	while (i < limit)
 	{
-		found = _memory.get(i);
+		found = _memory.get(i++);
 		if (found && found->getType() == type)
 			return found->clone();
 	}

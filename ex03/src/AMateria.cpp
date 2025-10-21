@@ -6,7 +6,7 @@
 /*   By: sliziard <sliziard@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/21 18:06:17 by sliziard          #+#    #+#             */
-/*   Updated: 2025/10/21 18:18:13 by sliziard         ###   ########.fr       */
+/*   Updated: 2025/10/21 21:22:47 by sliziard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,12 +28,11 @@ AMateria::AMateria(std::string const &type) : _type(type)
 #endif
 }
 
-AMateria::AMateria(const AMateria &other)
+AMateria::AMateria(const AMateria &other): _type(other._type)
 {
 #ifdef PRINT_CALLER
 	std::cout << "AMateria copy constructor called" << std::endl;
 #endif
-	*this = other;
 }
 // *Destructor
 AMateria::~AMateria()
