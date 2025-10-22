@@ -6,7 +6,7 @@
 /*   By: sliziard <sliziard@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/21 16:19:36 by sliziard          #+#    #+#             */
-/*   Updated: 2025/10/21 17:29:09 by sliziard         ###   ########.fr       */
+/*   Updated: 2025/10/22 13:15:33 by sliziard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,7 +33,7 @@
 
 static void sep(const char* t)
 {
-	std::cout << "\n=== " << t << " ===\n";
+	std::cout << "\n=== " << t << " ===" << std::endl;
 }
 
 static void sep(const char* t, const std::string &value)
