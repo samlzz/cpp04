@@ -6,7 +6,7 @@
 /*   By: sliziard <sliziard@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/21 19:15:52 by sliziard          #+#    #+#             */
-/*   Updated: 2025/10/21 22:12:11 by sliziard         ###   ########.fr       */
+/*   Updated: 2025/10/22 13:44:10 by sliziard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -65,6 +65,7 @@ Character &Character::operator=(const Character &other)
 	{
 		_name		 = other._name;
 		_inventory = other._inventory;
+		_dropped = NULL;
 	}
 	return *this;
 }
@@ -122,7 +123,10 @@ void Character::equip(AMateria *m)
 		std::cout << _name << " equipped materia " << m->getType()
 				  << " in slot " << i << std::endl;
 	else
+	{
 		std::cout << _name << " could not equip " << m->getType() << std::endl;
+		delete m;
+	}
 #endif
 }
 
