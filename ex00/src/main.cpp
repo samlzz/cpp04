@@ -6,7 +6,7 @@
 /*   By: sliziard <sliziard@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/21 15:24:57 by sliziard          #+#    #+#             */
-/*   Updated: 2025/10/21 15:25:31 by sliziard         ###   ########.fr       */
+/*   Updated: 2025/10/22 13:52:54 by sliziard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,6 +43,20 @@ int main()
 	i->makeSound();
 	j->makeSound();
 	meta->makeSound();
+	std::cout << std::endl;
+
+	{
+		const Animal* animals[3] = { new Dog(), new Cat(), new Animal() };
+
+		for (int i = 0; i < 3; ++i) {
+			std::cout << animals[i]->getType() << " says: ";
+			animals[i]->makeSound();
+		}
+
+		for (int i = 0; i < 3; ++i)
+			delete animals[i];
+	}
+	std::cout << std::endl;
 
 	const WrongAnimal *wrong = new WrongCat();
 	wrong->makeSound();
