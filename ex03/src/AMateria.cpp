@@ -6,7 +6,7 @@
 /*   By: sliziard <sliziard@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/21 18:06:17 by sliziard          #+#    #+#             */
-/*   Updated: 2025/10/21 21:22:47 by sliziard         ###   ########.fr       */
+/*   Updated: 2025/10/22 13:14:59 by sliziard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -49,6 +49,7 @@ AMateria &AMateria::operator=(const AMateria &other)
 #ifdef PRINT_CALLER
 	std::cout << "AMateria assignment operator called" << std::endl;
 #endif
+	(void)other;
 	return *this;
 }
 

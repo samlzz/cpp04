@@ -6,11 +6,10 @@
 /*   By: sliziard <sliziard@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/21 19:31:37 by sliziard          #+#    #+#             */
-/*   Updated: 2025/10/21 22:12:34 by sliziard         ###   ########.fr       */
+/*   Updated: 2025/10/22 13:16:36 by sliziard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <cstddef>
 #include <iostream>
 #include "MateriaSource.hpp"
 
@@ -59,7 +58,7 @@ void MateriaSource::learnMateria(AMateria *m)
 	if (_memory.push(m) == -1)
 	{
 #ifdef PRINT_CALLER
-		std::cout << "MateriaSource memory full, discarding \"" << m->getType() << "\"\n";
+		std::cout << "MateriaSource memory full, discarding \"" << m->getType() << "\"" << std::endl;
 #endif
 		delete m;
 	}
@@ -69,7 +68,7 @@ AMateria *MateriaSource::createMateria(std::string const &type)
 {
 	AMateria	*found;
 	int32_t		limit;
-	size_t		i;
+	int32_t		i;
 
 	limit = _memory.getSlotsNb();
 	i = 0;

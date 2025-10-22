@@ -6,11 +6,10 @@
 /*   By: sliziard <sliziard@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/21 18:20:32 by sliziard          #+#    #+#             */
-/*   Updated: 2025/10/21 21:20:24 by sliziard         ###   ########.fr       */
+/*   Updated: 2025/10/22 13:15:11 by sliziard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <cstdint>
 #include <iostream>
 #include "ASlot.hpp"
 #include "AMateria.hpp"
